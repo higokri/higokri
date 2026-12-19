@@ -6,7 +6,7 @@ bringing this efficiency to long-horizon agents and real-world embodied systems.
 
 🌎 [Homepage](https://sites.google.com/view/changwoobaek00/%ED%99%88)
 
-#### Selected work
+#### Selected work (led)
 
 - ⭐ **[RestoreKV](https://github.com/cvsp-lab/RestoreKV)** — (**Master's Thesis**) learned KV-cache restoration under aggressive eviction. 
   - 🥇 #1 on the [NVIDIA KVPress Leaderboard](https://huggingface.co/spaces/nvidia/kvpress-leaderboard)
